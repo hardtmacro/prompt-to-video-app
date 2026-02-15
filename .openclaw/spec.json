@@ -1,0 +1,22 @@
+{
+  "project_name": "prompt-to-video-app",
+  "description": "An app that generates multiple video scenes with AI-generated images and narration from a user-provided text prompt using Cloudflare's text-to-image and text-to-speech models.",
+  "features": [
+    "Text-to-image generation using Cloudflare Workers AI",
+    "Text-to-speech audio generation using Cloudflare Workers AI",
+    "Multiple scene generation from a single prompt",
+    "Each scene contains an AI-generated image and narration audio",
+    "Timeline/navigation bar to switch between scenes",
+    "Dark themed modern and professional UI"
+  ],
+  "is_update": false,
+  "existing_project": null,
+  "design_notes": "Dark theme, modern and professional look",
+  "has_dynamic_features": true,
+  "stack_tags": [
+    "nextjs",
+    "tailwind",
+    "typescript",
+    "framer-motion"
+  ]
+}
